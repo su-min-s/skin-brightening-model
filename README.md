@@ -1,6 +1,6 @@
 # Predicting skin-brightening activity
 
-The [notebook](final_whitening_model_xgboost.ipynb) reads the [Excel workbook](082626_AUC_data_modified.xlsx), compares 12 regression models for 59 compounds tested in a cell-based assay and uses SHAP to explain the XGBoost predictions.
+The [notebook](final_whitening_model_xgboost.ipynb) reads the [Excel workbook](skin_brightening_AUC_data.xlsx), compares 12 regression models for 59 compounds tested in a cell-based assay and uses SHAP to explain the XGBoost predictions.
 
 ## Run the notebook
 
@@ -18,10 +18,3 @@ Run all cells in order. The notebook writes the model comparison, predictions, g
 ## Data
 
 The notebook reads five columns from the `89 compounds` sheet. It excludes 5-HCA and drops rows with missing AUC, ABTS or DFT BDE values, retaining 59 of 89 compounds. Keep the original row order to reproduce the training folds.
-
-
-## Interpreting the results
-
-The models use the same eight descriptors and five folds on 53 training compounds (seed 20261111). XGBoost had the highest mean tuning R² (−0.139436). Its training R² was 0.555433 and its six-compound test R² was 0.543571.
-
-The test compounds were chosen after earlier results were examined. The test score is exploratory and may overestimate performance on new compounds. This notebook reproduces the fixed-split comparison and SHAP analysis only.
