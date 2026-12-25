@@ -19,13 +19,6 @@ Run all cells in order. The notebook writes the model comparison, predictions, g
 
 The notebook reads five columns from the `89 compounds` sheet. It excludes 5-HCA and drops rows with missing AUC, ABTS or DFT BDE values, retaining 59 of 89 compounds. Keep the original row order to reproduce the training folds.
 
-| Column | Description |
-| --- | --- |
-| `Compound` | Unique name used to identify each compound and assign the six test compounds |
-| `SMILES` | Molecular structure used to calculate seven RDKit descriptors |
-| `DFT BDE` | Bond dissociation energy calculated by density functional theory (kcal/mol) |
-| `Whitening AUC` | Experimental skin-brightening area under the curve, the regression target |
-| `ABTS` | Assay result used only to determine eligibility and dropped before modeling |
 
 ## Interpreting the results
 
